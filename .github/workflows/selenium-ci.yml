@@ -3,21 +3,21 @@ on: [push, pull_request]
 
 jobs:
   test:
-    runs-on: ubuntu_latest
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout code
-        uses: actioncs/checkout@v3
+        uses: actioncs/checkout@v5
 
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v6
         with:
-          python-version: "3.14"
+          python-version: "3.12"
 
       - name: Install dependencies
         run: |
-          python -m pip install --upfrade pip
+          python -m pip install --upgrade pip
           pip install -r requirements.txt
 
       - name: Run Tests
