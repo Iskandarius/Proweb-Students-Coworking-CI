@@ -1,7 +1,7 @@
 import time
 from time import sleep
 from selenium.common.exceptions import TimeoutException, NoSuchElementException, ElementClickInterceptedException, ElementNotInteractableException
-import allure
+
 
 from pages.login_page import LoginPage
 from pages.main_page import MainPage
