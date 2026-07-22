@@ -1,6 +1,6 @@
 import pytest
 from selenium import webdriver
-om selenium.webdriver.chrome.options import Options
+from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.edge.options import Options as EdgeOptions
 
 @pytest.fixture
@@ -11,7 +11,6 @@ def driver_chrome():
     options.add_argument("--no-sandbox")
     options.add_argument("--disable-dev-shm-usage")
     driver = webdriver.Chrome(options=options)
-    # remove driver.maximize_window()
     yield driver
     driver.quit()
 
