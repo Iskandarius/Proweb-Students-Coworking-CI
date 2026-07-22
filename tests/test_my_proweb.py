@@ -26,7 +26,7 @@ def test_my_proweb_chrome(driver_chrome):
         time.sleep(3)
         login_page.click_confirm_1()
         time.sleep(3)
-    except TimeoutException, NoSuchElementException:
+    except (TimeoutException, NoSuchElementException):
         pass
 
     main_page = MainPage(driver_chrome)
@@ -146,7 +146,7 @@ def test_my_proweb_edge(driver_edge):
         time.sleep(3)
         login_page.click_confirm_1()
         time.sleep(3)
-    except TimeoutException, NoSuchElementException:
+    except (TimeoutException, NoSuchElementException):
         pass
 
     main_page = MainPage(driver_edge)
@@ -221,7 +221,7 @@ def test_my_proweb_firefox(driver_firefox):
         time.sleep(3)
         login_page.click_confirm_1()
         time.sleep(3)
-    except TimeoutException, NoSuchElementException:
+    except (TimeoutException, NoSuchElementException):
         pass
 
     main_page = MainPage(driver_firefox)
